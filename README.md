@@ -31,7 +31,6 @@
 ```yaml
 name: Saatvik Pandey
 education: B.Tech @ IIT Patna
-cgpa: 7.9
 focus:
   - Scientific Machine Learning
   - Numerical Methods
